@@ -9,7 +9,7 @@ export const seedEvents = [
     capacity: 45, 
   },
   {
-    title: "Robotics Workshop", 
+    title: "Robotics Workshop (Robotik Atölyesi)", 
     category: "Workshop", 
     date: "20-10-2026", 
     time: "14:00", 

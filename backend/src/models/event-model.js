@@ -13,7 +13,10 @@ const eventSchema = new mongoose.Schema(
     category: {
       type: String,
       required: true,
-      enum: ["Seminar", "Workshop", "Talk", "Competition"],
+      enum: [ 
+        "Seminar", "Workshop", "Talk", "Competition",
+        "Seminer", "Atölye", "Söyleşi", "Yarışma",
+      ],
     },
     capacity: { type: Number, min: 0, default: 0 },
     date: { type: Date, required: true, set: parseDate, get: formatDate },

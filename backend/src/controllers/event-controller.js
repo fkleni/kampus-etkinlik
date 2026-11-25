@@ -22,7 +22,8 @@ export async function getEvents(req, res, next) {
     if (search) {
       // escape ( * ? etc. so they do not break the regex
       const safe = String(search).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      filter.title = { $regex: safe, $options: "i" };
+      const rx = { $regex: safe, $options: "i" };
+      filter.$or = [{ title: rx }, { description: rx }, { location: rx }];
     }
     const events = await Event.find(filter).sort({ date: 1 });
     res.json(events);
