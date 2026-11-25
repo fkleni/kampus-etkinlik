@@ -7,7 +7,11 @@ A web application where campus seminars, workshops and talks are listed, viewed,
 - **Student:** Fadime Kovalık — 2321032006
 - **Course:** Web Technologies and Programming
 
-## Sprint 8 — MongoDB and Mongoose (current)
+## Sprint 9 — Full CRUD and queries (current)
+
+The API now has `PATCH /events/:id`, `DELETE /events/:id` (204), search and category filter on `GET /events`, and `GET /events/upcoming`. Dates are sent and returned as `DD-MM-YYYY` and stored as a real `Date`. The frontend does not change. Details are in [`backend/README.md`](backend/README.md).
+
+## Sprint 8 — MongoDB and Mongoose
 
 The events are now stored in MongoDB Atlas instead of an array in memory. The addresses of the API do not change; the controller uses the `Event` model (`find`, `findById`, `create`). The connection string comes from `MONGODB_URI` in `backend/.env` (not in the repo). `npm run seed` fills the database with 6 events. The frontend does not change. Tagged `sprint-08`. Details are in [`backend/README.md`](backend/README.md).
 
