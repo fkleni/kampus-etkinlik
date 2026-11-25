@@ -2,7 +2,7 @@ export const seedEvents = [
  {
     title: "Career Days", 
     category: "Seminar", 
-    date: "2026-10-12", 
+    date: "12-10-2026", 
     time: "10:00", 
     location: "Innovation Laboratory", 
     description: "Alumni talks and networking.", 
@@ -12,7 +12,7 @@ export const seedEvents = [
   {
     title: "Robotics Workshop", 
     category: "Workshop", 
-    date: "2026-10-20", 
+    date: "20-10-2026", 
     time: "14:00", 
     location: "Electronics Laboratory", 
     description: "Build and program a line-following robot with Arduino.", 
@@ -22,7 +22,7 @@ export const seedEvents = [
   {
     title: "Cyber Security Talk", 
     category: "Talk", 
-    date: "2026-10-27", 
+    date: "27-10-2026", 
     time: "13:00", 
     location: "Lecture Hall B1", 
     description: "An industry expert talks about careers in cyber security.", 
@@ -32,7 +32,7 @@ export const seedEvents = [
   {
     title: "Web Design Workshop", 
     category: "Workshop", 
-    date: "2026-11-03", 
+    date: "03-11-2026", 
     time: "15:00", 
     location: "Computer Laboratory 1", 
     description: "Create your first personal web page with HTML and CSS.", 
@@ -42,7 +42,7 @@ export const seedEvents = [
   {
     title: "Entrepreneurship Talk", 
     category: "Talk", 
-    date: "2026-11-24", 
+    date: "24-11-2026", 
     time: "13:30", 
     location: "Lecture Hall B2", 
     description: "Young founders share their start-up stories.", 
@@ -52,7 +52,7 @@ export const seedEvents = [
   {
     title: "Artificial Intelligence Seminar", 
     category: "Seminar", 
-    date: "2026-12-08", 
+    date: "08-12-2026", 
     time: "11:00", 
     location: "Conference Hall A", 
     description: "An introduction to artificial intelligence and its everyday uses.", 
