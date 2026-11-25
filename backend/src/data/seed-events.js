@@ -7,7 +7,6 @@ export const seedEvents = [
     location: "Innovation Laboratory", 
     description: "Alumni talks and networking.", 
     capacity: 45, 
-    image: "/career-days.jpg" 
   },
   {
     title: "Robotics Workshop", 
@@ -17,7 +16,6 @@ export const seedEvents = [
     location: "Electronics Laboratory", 
     description: "Build and program a line-following robot with Arduino.", 
     capacity: 25, 
-    image: "/robotics-workshop.jpg" 
   },
   {
     title: "Cyber Security Talk", 
@@ -27,27 +25,24 @@ export const seedEvents = [
     location: "Lecture Hall B1", 
     description: "An industry expert talks about careers in cyber security.", 
     capacity: 50, 
-    image: "/cyber-security-talk.jpg" 
   },
   {
     title: "Web Design Workshop", 
     category: "Workshop", 
-    date: "03-11-2026", 
+    date: "03-12-2026", 
     time: "15:00", 
     location: "Computer Laboratory 1", 
     description: "Create your first personal web page with HTML and CSS.", 
     capacity: 30, 
-    image: "/web-design-workshop.jpg" 
   },
   {
     title: "Entrepreneurship Talk", 
     category: "Talk", 
-    date: "24-11-2026", 
+    date: "15-12-2026", 
     time: "13:30", 
     location: "Lecture Hall B2", 
     description: "Young founders share their start-up stories.", 
     capacity: 80, 
-    image: "/entrepreneurship-talk.jpg" 
   },
   {
     title: "Artificial Intelligence Seminar", 
@@ -57,6 +52,5 @@ export const seedEvents = [
     location: "Conference Hall A", 
     description: "An introduction to artificial intelligence and its everyday uses.", 
     capacity: 100, 
-    image: "/artificial-intelligence-seminar.jpg" 
   },
 ];
