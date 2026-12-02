@@ -13,7 +13,7 @@ const eventSchema = new mongoose.Schema(
     category: {
       type: String,
       required: true,
-      enum: [ 
+      enum: [
         "Seminar", "Workshop", "Talk", "Competition",
         "Seminer", "Atölye", "Söyleşi", "Yarışma",
       ],
@@ -23,6 +23,11 @@ const eventSchema = new mongoose.Schema(
     time: { type: String, default: "" },
     location: { type: String, trim: true, default: "" },
     description: { type: String, trim: true, maxlength: 500, default: "" },
+    owner: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      required: true,
+    },
   },
   { timestamps: true, toJSON: { getters: true }, id: false }
 );
