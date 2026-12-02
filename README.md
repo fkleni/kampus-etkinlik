@@ -7,13 +7,9 @@ A web application where campus seminars, workshops and talks are listed, viewed,
 - **Student:** Fadime Kovalık — 2321032006
 - **Course:** Web Technologies and Programming
 
-## Sprint 9 — Full CRUD and queries (current)
+## Sprint 10 — Register, login and JWT (current)
 
-The API now has `PATCH /events/:id`, `DELETE /events/:id` (204), search and category filter on `GET /events`, and `GET /events/upcoming`. Dates are sent and returned as `DD-MM-YYYY` and stored as a real `Date`. The frontend does not change. Details are in [`backend/README.md`](backend/README.md).
-
-## Sprint 8 — MongoDB and Mongoose
-
-The events are now stored in MongoDB Atlas instead of an array in memory. The addresses of the API do not change; the controller uses the `Event` model (`find`, `findById`, `create`). The connection string comes from `MONGODB_URI` in `backend/.env` (not in the repo). `npm run seed` fills the database with 6 events. The frontend does not change. Tagged `sprint-08`. Details are in [`backend/README.md`](backend/README.md).
+Users can register (`POST /auth/register`), log in (`POST /auth/login`) and get a JWT token. `GET /auth/me` returns the token owner. Creating, updating and deleting events needs a token; every event has an `owner`, and only the owner can change or delete it (others get 403). Reading events stays public. Passwords are stored only as bcrypt hashes. The frontend does not change. Tagged `sprint-10`. Details are in [`backend/README.md`](backend/README.md).
 
 ```
 cd backend
@@ -22,15 +18,17 @@ npm run seed
 npm run dev      # http://localhost:3000
 ```
 
-## Sprint 7 — Express REST API 
+## Sprint 9 — Full CRUD and queries
 
-A second app, `backend/`, serves the events as JSON with Node and Express (port 3000, data in memory). The frontend does not change in this sprint. Tagged `sprint-07`. Run commands, the REST contract and the folder structure are in [`backend/README.md`](backend/README.md).
+The API now has `PATCH /events/:id`, `DELETE /events/:id` (204), search and category filter on `GET /events`, and `GET /events/upcoming`. Dates are sent and returned as `DD-MM-YYYY` and stored as a real `Date`. The frontend does not change. Tagged `sprint-09`. Details are in [`backend/README.md`](backend/README.md).
 
-```
-cd backend
-npm install
-npm run dev      # http://localhost:3000
-```
+## Sprint 8 — MongoDB and Mongoose
+
+The events are now stored in MongoDB Atlas instead of an array in memory. The addresses of the API do not change; the controller uses the `Event` model (`find`, `findById`, `create`). The connection string comes from `MONGODB_URI` in `backend/.env` (not in the repo). `npm run seed` fills the database with 6 events. The frontend does not change. Tagged `sprint-08`. Details are in [`backend/README.md`](backend/README.md).
+
+## Sprint 7 — Express REST API
+
+A second app, `backend/`, serves the events as JSON with Node and Express (port 3000). The frontend does not change in this sprint. Tagged `sprint-07`. Run commands, the REST contract and the folder structure are in [`backend/README.md`](backend/README.md).
 
 The backend is not deployed; the Vercel setup of the frontend stays the same.
 
@@ -77,8 +75,6 @@ App       Header, Navigation, Routes (10 routes), Footer   (no state)
 | `utils/format-date.ts` | `formatDate`, shared by the card, the detail and the admin table. |
 | `vercel.json` | Sends every address to `index.html` so refreshing `/events` or `/admin` does not give a 404. |
 
-Removed in this sprint: `types/page.ts` and the page state, `go()` and button props in `App.tsx`.
-
 ### Form rules
 
 | Field | Rule |
@@ -109,19 +105,6 @@ The single `App.tsx` was split into 9 components with typed `props` and callback
 ## Sprint 4 — Vite, TypeScript and React
 
 React + TypeScript project in the `frontend` folder: typed data, pure filter functions, state instead of a router. Tagged `sprint-04`.
-
-| File | What it does |
-| --- | --- |
-| `package.json` | Project name, commands (`dev`, `build`, `preview`) and the list of packages. |
-| `package-lock.json` | The exact versions of all installed packages. |
-| `node_modules/` | The downloaded packages; it is not sent to GitHub. |
-| `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json` | TypeScript settings for the app and for the Vite config. |
-| `vite.config.ts` | Vite settings, including the React plugin. |
-| `index.html` | The only HTML page; it contains an empty `div#root`. |
-| `src/main.tsx` | Starts React and draws `App` into `div#root`. |
-| `src/App.css` | All styles (Sprint 3 CSS, colors and font come from the student number). |
-| `src/data/events.ts` | The 6 typed events. |
-| `public/` | Files copied as they are: the event posters and the campus image. |
 
 ## Sprint 3 — JavaScript and DOM
 
