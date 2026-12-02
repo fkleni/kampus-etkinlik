@@ -4,6 +4,11 @@ import { connectDatabase } from "./config/database.js";
 
 const PORT = process.env.PORT || 3000;
 
+if (!process.env.JWT_SECRET) {
+  console.error("JWT_SECRET is not defined");
+  process.exit(1);
+}
+
 try {
   await connectDatabase();
   app.listen(PORT, () => {
